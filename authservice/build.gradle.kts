@@ -23,7 +23,7 @@ dependencies {
 	testImplementation("org.springframework.security:spring-security-test")
 	implementation("org.springframework.boot:spring-boot-starter-validation")
     implementation("javax.validation:validation-api:2.0.1.Final")
-    implementation("org.hibernate.validator:hibernate-validator:6.1.7.Final")
+    implementation("org.hibernate.validator:hibernate-validator:9.1.1.Final")
 	// Micrometer Prometheus registry for exposing metrics
     implementation("io.micrometer:micrometer-registry-prometheus")
     // Spring Boot Actuator for metrics endpoint
